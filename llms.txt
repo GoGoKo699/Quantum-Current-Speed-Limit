@@ -1,0 +1,25 @@
+# Quantum Current Speed Limit
+
+For the model, quantifiers, control resources and limit order, start at
+science/model.md. README.md gives the physical question and main results.
+
+How can an interacting problem use a free spectrum?
+Read science/tilt.md. The weighted generator is bounded by a scalar
+exclusion matrix. The physical Hamiltonian may remain interacting.
+
+What attains the threshold?
+Read science/mirror.md for couplings, charge count and two finite examples.
+The mirror is not asserted optimal at every time.
+
+Where does the leading probability cost come from?
+Read science/upper.md for the two time boundaries and positive spectral
+trace, then science/lower.md for the balanced rotation and rounded profile.
+One bounds every allowed controller. The other supplies a finite protocol.
+Keep t = JT, large time before small excess, and the length condition.
+Do not extrapolate to typical fluctuations or unrestricted particle moves.
+
+For attribution, see references/RELATED_WORK.md and references/references.bib.
+For study, learning/KAY_BRIDGE.md translates Kay's review and
+learning/MILESTONES.md links 10 background and 20 research questions.
+For finite evidence, see verification/README.md and run
+python3 verification/check_transport.py with NumPy and SciPy.
